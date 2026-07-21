@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.rohitcodilya/fixzi-mcp",
+  "title": "Fixzi — MCP & API Schema Drift Monitor",
+  "description": "Monitor MCP server tool schemas, API contracts, and AI output schemas for breaking changes. Get alerts when tools are removed, renamed, or parameters change. Query your monitors from inside Claude Code or Cursor.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/rohitcodilya/fixzi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fixzi.ai/api/mcp"
+    }
+  ]
+}
